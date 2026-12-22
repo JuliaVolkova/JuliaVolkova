@@ -5,7 +5,7 @@ Hello! My name is Julia, and I am a frontend developer with over 9 years of expe
 ### Educational Activities
 Over the past few years, I have been actively engaged in mentoring. I worked on two educational platforms, guiding student groups in JavaScript and React courses. 
 Also, sometimes I write articles or make translations:
-- [Doka Guide — Что происходит, когда вы вводите URL в адресную строку](https://habr.com/ru/companies/yandex_praktikum/articles/812139/](https://doka.guide/tools/what-happens-when-you-enter-url/);
+- [Doka Guide — Что происходит, когда вы вводите URL в адресную строку](https://doka.guide/tools/what-happens-when-you-enter-url/);
 - [Мегагайд: культура работы с Git](https://habr.com/ru/companies/yandex_praktikum/articles/812139/);
 - [Гид по IT-сообществам: форматы, особенности и очень много ссылок](https://habr.com/ru/companies/yandex_praktikum/articles/874834/);
 - [You Don’t Know JS: Async & Performance by Kyle Simpson — Generators chapter](https://github.com/devSchacht/You-Dont-Know-JS/blob/master/async%20%26%20performance/ch4.md);
