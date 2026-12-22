@@ -12,7 +12,7 @@ Also, sometimes I write articles or make translations:
 - [Introduction to Immutable.js and Functional Programming Concepts by Sebastián Peyrott](https://medium.com/devschacht/sebasti%C3%A1n-peyrott-introduction-to-immutablejs-and-functional-programming-concepts-b3a6555af0ee).
 
 ## Community Involvement
-I founded a professional developer community in Tbilisi called [Tbilisi JS](https://t.me/tbilisi_js) 🤟. We actively communicate, share experiences, and organize meetups and conferences. On June 1st, I organized our community’s first conference, which became a significant event for everyone involved. Here are our [Telegram chat](https://t.me/tbilisi_js_chat) and [YouTube channel](https://www.youtube.com/@TbilisiJS).
+I founded a professional developer community in Tbilisi called [Tbilisi JS](https://tbilisijs.dev/) 🤟. We actively communicate, share experiences, and organize meetups and conferences. On June 1st, I organized our community’s first conference, which became a significant event for everyone involved. Here are our [Telegram channel](https://t.me/tbilisi_js) and [Telegram chat](https://t.me/tbilisi_js_chat) and [YouTube channel](https://www.youtube.com/@TbilisiJS).
 
 ## Contact
 I am excited to connect and discuss potential opportunities — contact me at [Telegram](https://t.me/JulieVolkova) or [LinkedIn](https://www.linkedin.com/in/julie-volkova/).
